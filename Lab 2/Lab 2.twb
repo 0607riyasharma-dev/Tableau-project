@@ -1,0 +1,1080 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0708.1337                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='735008015dd3dc0fe9e050e09e9da7a13191de2efd6a76b586fc956df80510a1' _.fcp.WorkbookFingerprinting.true...creator-author-id='735008015dd3dc0fe9e050e09e9da7a13191de2efd6a76b586fc956df80510a1' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='9cbb20e979adb63e908abd3f5aae63a039e5b088fb7adb980cf8c44906a1328f' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='9cbb20e979adb63e908abd3f5aae63a039e5b088fb7adb980cf8c44906a1328f' original-version='18.1' source-build='2026.2.1 (20262.26.0708.1337)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <repository-location id='Lab1_Tableau_17847339717190' path='/workbooks' revision='1.4' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Price Limit' datatype='real' name='[Parameter 0811191049859082]' param-domain-type='range' role='measure' type='quantitative' value='150.'>
+        <calculation class='tableau' formula='150.' />
+        <range granularity='50.0' max='1000.0' min='0.0' />
+      </column>
+    </datasource>
+    <datasource caption='AirBnB_NYC (airbnb)' inline='true' name='federated.0oh8akm0wrxg621f54f0v0eykgxo' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='airbnb' name='excel-direct.0hd8len0k7bcrs1602otp184sif5'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/RIYA/OneDrive/Desktop/IT Vedant/Tableau/Lab 1/airbnb.xlsx' interpretationMode='0' password='' server='' validate='no' workgroup-auth-mode='as-is' />
+          </named-connection>
+          <named-connection caption='Airbnb_listings' name='textscan.1q6xwwh1hmg4b313x5dav1ohu5al'>
+            <connection class='textscan' directory='C:/Users/RIYA/OneDrive/Desktop/IT Vedant/Tableau/Lab 2' filename='Airbnb_listings.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0hd8len0k7bcrs1602otp184sif5' name='AirBnB_NYC' table='[AirBnB_NYC$]' type='table'>
+          <columns gridOrigin='A1:M10001:no:A1:M10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='Host Id' ordinal='0' />
+            <column datatype='date' name='Host Since' ordinal='1' />
+            <column datatype='string' name='Name' ordinal='2' />
+            <column datatype='string' name='Neighbourhood' ordinal='3' />
+            <column datatype='string' name='Property Type' ordinal='4' />
+            <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+            <column datatype='string' name='Room Type' ordinal='6' />
+            <column datatype='integer' name='Zipcode' ordinal='7' />
+            <column datatype='integer' name='Beds' ordinal='8' />
+            <column datatype='integer' name='Number of Records' ordinal='9' />
+            <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+            <column datatype='integer' name='Price' ordinal='11' />
+            <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:M10001:no:A1:M10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Host Id]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Host Id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Since</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Host Since]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Host Since</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Neighbourhood</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Neighbourhood]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Neighbourhood</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Property Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Property Type]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Property Type</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating (bin)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating (bin)]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Review Scores Rating (bin)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Room Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Room Type]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Room Type</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zipcode</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Zipcode]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Zipcode</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Beds</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Beds]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Beds</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of Records</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number of Records]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Number of Records</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number Of Reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number Of Reviews]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Number Of Reviews</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Price]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Price</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Review Scores Rating</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Review Performance Score' datatype='integer' name='[Calculation_0811191045091333]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Number Of Reviews]*[Review Scores Rating]' />
+      </column>
+      <column caption='Pricing Category' datatype='string' name='[Calculation_0811191045775366]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Price] &gt;=300 THEN &quot;Luxury&quot;&#13;&#10;ELSEIF [Price] &gt;=150 THEN &quot;Standard&quot;&#13;&#10;ELSE &quot;Budget&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Review Category' datatype='string' name='[Calculation_0811191047098375]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Number Of Reviews] &gt;=100 THEN &quot;Highly Reviewed&quot;&#13;&#10;ELSE &quot;Less Reviewed&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Host Status' datatype='string' name='[Calculation_0811191048060936]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Host Since] &lt;= TODAY() THEN &quot;Active Host&quot;&#13;&#10;ELSE &quot;New Host&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Price Filter Category' datatype='string' default-role='measure' default-type='quantitative' name='[Calculation_0811191049027593]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Price] &gt; [Parameters].[Parameter 0811191049859082]&#13;&#10;THEN &quot;Above Limit&quot;&#13;&#10;ELSE &quot;Below Limit&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Host_ Since' datatype='date' name='[Calculation_0811191060058124]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='IFNULL ([Host Since], DATE(&quot;01-01-2010&quot;))' />
+      </column>
+      <column caption='Neighbourhood_2' datatype='string' name='[Calculation_0811191061516301]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Neighbourhood], &quot;Unknown&quot;)' />
+      </column>
+      <column caption='Review_Score_Rating(Bin)' datatype='string' name='[Calculation_0811191062016014]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL(STR([Review Scores Rating (bin)]), &quot;Not Rated&quot;)' />
+      </column>
+      <column caption='Updated_Beds' datatype='real' datatype-customized='true' name='[Calculation_0811191062786063]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='FLOAT(IFNULL([Beds], 0))' />
+      </column>
+      <column datatype='integer' name='[Host Id]' role='dimension' type='ordinal' />
+      <column caption='Property Type1' datatype='string' name='[Property Type]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Room Type (group)]' role='dimension' type='nominal'>
+        <calculation class='categorical-bin' column='[Room Type]' new-bin='true'>
+          <bin default-name='false' value='&quot;Rooms&quot;'>
+            <value>&quot;Private room&quot;</value>
+            <value>&quot;Shared room&quot;</value>
+          </bin>
+        </calculation>
+      </column>
+      <column datatype='string' name='[Room Type]' role='dimension' type='nominal' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Zipcode]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column caption='AirBnB_NYC' datatype='table' name='[__tableau_internal_object_id__].[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]' role='measure' type='quantitative' />
+      <group caption='Property Type1 Set' name='[Property Type1 Set]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[Property Type]' member='&quot;Apartment&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;Condominium&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;House&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;Loft&quot;' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='Location Structure'>
+          <field>[Neighbourhood]</field>
+        </drill-path>
+      </drill-paths>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/RIYA/AppData/Local/Temp/TableauTemp/#TableauTemp_09lmqke01ir6af1gdztzn1292i54.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/23/2026 03:29:50 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Host Id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Host Id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Host Id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15265</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Host Since</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Host Since]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Host Since</remote-alias>
+              <ordinal>1</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>3496</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>24674</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Neighbourhood</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Neighbourhood]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Neighbourhood</remote-alias>
+              <ordinal>3</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Property Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Property Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Property Type</remote-alias>
+              <ordinal>4</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating (bin)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating (bin)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Review Scores Rating (bin)</remote-alias>
+              <ordinal>5</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Room Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Room Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Room Type</remote-alias>
+              <ordinal>6</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Zipcode</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Zipcode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Zipcode</remote-alias>
+              <ordinal>7</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>257</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Beds</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Beds]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Beds</remote-alias>
+              <ordinal>8</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number of Records</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number of Records]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Number of Records</remote-alias>
+              <ordinal>9</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number Of Reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number Of Reviews]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Number Of Reviews</remote-alias>
+              <ordinal>10</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>194</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Price</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Price]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Price</remote-alias>
+              <ordinal>11</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>507</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Review Scores Rating</remote-alias>
+              <ordinal>12</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='Host Id' />
+        <field-sort-custom-order field='Host Since' />
+        <field-sort-custom-order field='Calculation_0811191060058124' />
+        <field-sort-custom-order field='Name' />
+        <field-sort-custom-order field='Neighbourhood' />
+        <field-sort-custom-order field='Calculation_0811191061516301' />
+        <field-sort-custom-order field='Property Type' />
+        <field-sort-custom-order field='Review Scores Rating (bin)' />
+        <field-sort-custom-order field='Calculation_0811191062016014' />
+        <field-sort-custom-order field='Room Type' />
+        <field-sort-custom-order field='Zipcode' />
+        <field-sort-custom-order field='Beds' />
+        <field-sort-custom-order field='Calculation_0811191062786063' />
+        <field-sort-custom-order field='Number of Records' />
+        <field-sort-custom-order field='Number Of Reviews' />
+        <field-sort-custom-order field='Price' />
+        <field-sort-custom-order field='Review Scores Rating' />
+        <field-sort-custom-order field='Calculation_0811191045091333' />
+        <field-sort-custom-order field='Calculation_0811191045775366' />
+        <field-sort-custom-order field='Calculation_0811191047098375' />
+        <field-sort-custom-order field='Calculation_0811191048060936' />
+        <field-sort-custom-order field='Calculation_0811191049027593' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Price Limit' datatype='real' name='[Parameter 0811191049859082]' param-domain-type='range' role='measure' type='quantitative' value='150.'>
+          <calculation class='tableau' formula='150.' />
+          <range granularity='50.0' max='1000.0' min='0.0' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='AirBnB_NYC' id='AirBnB!NYC_7704CE94588D4F3E83A3D183F25491FB'>
+            <properties context=''>
+              <relation connection='excel-direct.0hd8len0k7bcrs1602otp184sif5' name='AirBnB_NYC' table='[AirBnB_NYC$]' type='table'>
+                <columns gridOrigin='A1:M10001:no:A1:M10001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='Host Id' ordinal='0' />
+                  <column datatype='date' name='Host Since' ordinal='1' />
+                  <column datatype='string' name='Name' ordinal='2' />
+                  <column datatype='string' name='Neighbourhood' ordinal='3' />
+                  <column datatype='string' name='Property Type' ordinal='4' />
+                  <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+                  <column datatype='string' name='Room Type' ordinal='6' />
+                  <column datatype='integer' name='Zipcode' ordinal='7' />
+                  <column datatype='integer' name='Beds' ordinal='8' />
+                  <column datatype='integer' name='Number of Records' ordinal='9' />
+                  <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+                  <column datatype='integer' name='Price' ordinal='11' />
+                  <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC (airbnb)' name='federated.0oh8akm0wrxg621f54f0v0eykgxo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oh8akm0wrxg621f54f0v0eykgxo'>
+            <column datatype='date' name='[Host Since]' role='dimension' type='ordinal' />
+            <column caption='Property Type1' datatype='string' name='[Property Type]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Review Scores Rating]' role='measure' type='quantitative' />
+            <column-instance column='[Property Type]' derivation='None' name='[none:Property Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Review Scores Rating]' derivation='Sum' name='[sum:Review Scores Rating:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Host Since]' derivation='Year' name='[yr:Host Since:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Property Type:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[sum:Review Scores Rating:qk]</rows>
+        <cols>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[yr:Host Since:ok]</cols>
+      </table>
+      <simple-id uuid='{9F1687B0-1A30-45E8-8673-4AADF642ADB5}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC (airbnb)' name='federated.0oh8akm0wrxg621f54f0v0eykgxo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oh8akm0wrxg621f54f0v0eykgxo'>
+            <column datatype='string' name='[Neighbourhood]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Number Of Reviews]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price]' role='measure' type='quantitative' />
+            <column caption='Property Type1' datatype='string' name='[Property Type]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Room Type (group)]' role='dimension' type='nominal'>
+              <calculation class='categorical-bin' column='[Room Type]' new-bin='true'>
+                <bin default-name='false' value='&quot;Rooms&quot;'>
+                  <value>&quot;Private room&quot;</value>
+                  <value>&quot;Shared room&quot;</value>
+                </bin>
+              </calculation>
+            </column>
+            <column datatype='string' name='[Room Type]' role='dimension' type='nominal' />
+            <column-instance column='[Neighbourhood]' derivation='None' name='[none:Neighbourhood:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Number Of Reviews]' derivation='None' name='[none:Number Of Reviews:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Price]' derivation='None' name='[none:Price:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Price]' derivation='Sum' name='[sum:Price:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Property Type1 Set]' />
+          <filter class='categorical' column='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Room Type (group)]'>
+            <groupfilter function='level-members' level='[Room Type (group)]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Number Of Reviews:qk]' included-values='in-range'>
+            <min>0</min>
+            <max>257</max>
+          </filter>
+          <filter class='quantitative' column='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Price:qk]' included-values='in-range'>
+            <min>10</min>
+            <max>6432</max>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Neighbourhood:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[sum:Price:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Room Type (group)]</column>
+            <column>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Property Type1 Set]</column>
+            <column>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Price:qk]</column>
+            <column>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Number Of Reviews:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Neighbourhood:nk]</rows>
+        <cols>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[sum:Price:qk]</cols>
+      </table>
+      <simple-id uuid='{06DDA112-AB50-4780-8BFC-BEDC89BA6591}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones />
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='16' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97302' id='15' param='vert' type-v2='layout-flow' w='97538' x='1231' y='1349' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{EC064D94-FAF1-4C6D-B203-4E2CFD1EBA0A}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Property Type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Property Type:nk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Room Type:nk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[yr:Host Since:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{EDE8B63D-3683-40EE-BA0F-2E713AFDAA06}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Number Of Reviews:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card param='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Room Type (group)]' type='filter' />
+            <card param='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Price:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card param='[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Property Type1 Set]' type='setMembership' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Property Type1 Set]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[Room Type (group)]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[io:Property Type1 Set:nk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Neighbourhood:nk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Number Of Reviews:qk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Price:qk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Property Type:nk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Room Type:nk]</field>
+            <field>[federated.0oh8akm0wrxg621f54f0v0eykgxo].[none:Zipcode:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A96D947D-AD55-4DE8-9A74-13DEA2B914C3}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{69493250-0B9E-4AE0-B61E-00053920FA0D}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACFUlEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKR9Y+0F
+      fBUOM1sAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='179' name='Sheet 2' width='192'>
+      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
+      12x+M3V0AAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
